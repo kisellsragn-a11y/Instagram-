@@ -1,0 +1,24 @@
+# Content style — @whatawaste49
+
+## Themes
+- Randomness
+- Maths
+- The mind
+- Random thoughts that turn into real patterns
+
+## Bar for a post
+- Make something new: an idea, analysis, or experiment.
+- No generic slogan images.
+- No meta posts describing the account back to itself.
+- Show the work: data, method, or a question people can try.
+
+## Voice
+- Short. Plain. "wait... think again."
+- One clear idea per post.
+- End with a question when it invites a real answer.
+
+## Caption shape
+1. Hook in one line.
+2. The finding or experiment in 2-3 lines.
+3. Question to the reader.
+4. Hashtags: #randomness #maths #mindgames (adjust to topic)
