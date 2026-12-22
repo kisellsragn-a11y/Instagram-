@@ -3,16 +3,29 @@
   "title": "A building that turns 90°",
   "account": "@whatawaste49",
   "format": "carousel",
-  "status": "ready-to-post",
-  "approved": false,
-  "published": false,
-  "instagram_url": null,
-  "published_at": null,
-  "media": ["image-01.jpg", "image-02.jpg", "image-03.jpg"],
-  "media_sources": ["image-01.svg", "image-02.svg", "image-03.svg"],
+  "status": "published",
+  "approved": true,
+  "published": true,
+  "instagram_url": "https://www.instagram.com/p/DhQIUrzjlO2/",
+  "published_at": "2026-12-22T14:07:43+01:00",
+  "media": [
+    "image-01.jpg",
+    "image-02.jpg",
+    "image-03.jpg"
+  ],
+  "media_sources": [
+    "image-01.svg",
+    "image-02.svg",
+    "image-03.svg"
+  ],
   "cover": "cover.jpg",
   "caption_file": "caption.md",
-  "themes": ["architecture", "mathematics", "patterns", "human mind"],
+  "themes": [
+    "architecture",
+    "mathematics",
+    "patterns",
+    "human mind"
+  ],
   "created": "2026-12-22",
   "sources": [
     "https://calatrava.com/projects/turning-torso-malmoe.html",

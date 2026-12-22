@@ -1,7 +1,7 @@
 # post-001 — A building that turns 90°
 
 Format: carousel, 3 images (image-01.jpg, image-02.jpg, image-03.jpg), cover.jpg = image-01
-Status: ready for approval, NOT published
+Status: published 2026-12-22 — https://www.instagram.com/p/DhQIUrzjlO2/
 
 ## Caption
 A building that turns 90°.

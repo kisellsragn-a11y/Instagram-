@@ -3,7 +3,7 @@
 | Date | Post | Status | Notes |
 |---|---|---|---|
 | 2026-12-22 | 10 posts in (slogan image) | published | Called "very lazy" — bar raised after this |
-| TBD | post-001 — A building that turns 90° (Turning Torso) | ready-to-post, awaiting approval | Carousel, 3 original diagrams; do not publish without explicit approval |
+| 2026-12-22 | post-001 — A building that turns 90° (Turning Torso) | published | https://www.instagram.com/p/DhQIUrzjlO2/ |
 
 ## Rhythm
 - Quality over frequency: a few substantive posts a week beats bursts.
