@@ -1,10 +1,11 @@
 # Content style — @whatawaste49
 
 ## Themes
-- Randomness
-- Maths
-- The mind
-- Random thoughts that turn into real patterns
+- Architecture and visual design
+- Mathematics and patterns
+- The human mind
+- Randomness and unexpected connections
+- Interesting observations about everyday life
 
 ## Bar for a post
 - Make something new: an idea, analysis, or experiment.
