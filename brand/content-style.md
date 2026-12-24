@@ -27,3 +27,5 @@
 ## Sign-off rule (Keymore, 2026-12-24)
 - Every post ends with: wait... think again; what a waste
 - The final words of every caption and reel end-card are "what a waste".
+
+- Reel safe zone: bottom of 9:16 is covered by Instagram account/description UI. All on-screen text must sit above it — title around y=260, captions around y=1280 on 1080x1920, nothing important below y=1400. (Keymore, 2026-12-24)

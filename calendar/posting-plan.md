@@ -17,3 +17,4 @@
 - 2026-12-24 — post-011 Fooled by Randomness Ep.1 survivorship published (v3 cinematic)
 
 - 2026-12-24 — post-012 Time in Sweden published
+- 2026-12-24 — post-013 Fooled by Randomness Ep.2 Russian roulette published
