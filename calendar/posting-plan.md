@@ -6,6 +6,7 @@
 | 2026-12-22 | post-001 — A building that turns 90° (Turning Torso) | published | https://www.instagram.com/p/DhQIUrzjlO2/ |
 | 2026-12-24 | post-002 — 23 people, one shared birthday? (Manim reel) | published | https://www.instagram.com/reel/DhUmGxWPm2_/ |
 | 2026-12-24 | post-003 — 3 doors, 1 car, 2 goats (Monty Hall Manim reel) | published | https://www.instagram.com/reel/DhUoh3bPL2v/ |
+| 2026-12-24 | post-004 — Galton board, Xiaohei (Manim reel) | published | https://www.instagram.com/reel/DhUrSXevtAX/ |
 
 ## Rhythm
 - Quality over frequency: a few substantive posts a week beats bursts.

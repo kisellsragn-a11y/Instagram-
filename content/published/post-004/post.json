@@ -1,0 +1,26 @@
+{
+  "account": "@whatawaste49",
+  "approved": true,
+  "caption_file": "caption.md",
+  "cover": "reel-cover.jpg",
+  "created": "2026-12-24",
+  "format": "reel",
+  "id": "post-004",
+  "media": [
+    "reel.mp4",
+    "image-01.jpg"
+  ],
+  "notes": "Galton board, 10 rows: bin shares computed exactly from binomial(10): 0.1,1.0,4.4,11.7,20.5,24.6,20.5,11.7,4.4,1.0,0.1 percent. Illustration in Ian Xiaohei style (skill installed 2026-12-24, MIT), adapted vertical 4:5 with English annotations. Animated with Manim: 160 simulated balls (seed 4), 20s vertical reel; Xiaohei illustration kept as image-01/cover alternative.",
+  "published": true,
+  "source": "ian-xiaohei-illustrations skill",
+  "status": "published",
+  "themes": [
+    "mathematics",
+    "patterns",
+    "human mind",
+    "randomness"
+  ],
+  "title": "Random bounce, same shape",
+  "instagram_url": "https://www.instagram.com/reel/DhUrSXevtAX/",
+  "published_at": "2026-12-24"
+}
