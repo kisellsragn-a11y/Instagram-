@@ -9,6 +9,18 @@ class Galton(Scene):
         self.camera.background_color=BG
         title=Text("every bounce is random",font_size=46,weight=BOLD).to_edge(UP,buff=0.8)
         self.play(Write(title),run_time=1.0)
+
+        # Xiaohei: black blob, white dot eyes, thin legs, on a ladder pouring
+        body=Ellipse(width=0.95,height=1.35,fill_color=BLACK,fill_opacity=1,stroke_color=WHITE,stroke_width=3).move_to([-3.15,5.55,0])
+        eyes=VGroup(Dot([-3.30,5.78,0],radius=0.045,color=WHITE),Dot([-3.02,5.78,0],radius=0.045,color=WHITE))
+        legs=VGroup(Line([-3.35,4.88,0],[-3.35,4.25,0],stroke_width=5,color=WHITE),Line([-2.95,4.88,0],[-2.95,4.25,0],stroke_width=5,color=WHITE))
+        ladder=VGroup(Line([-3.62,4.25,0],[-3.85,2.45,0],stroke_width=4,color=GREY_B),Line([-2.68,4.25,0],[-2.91,2.45,0],stroke_width=4,color=GREY_B))
+        for i in range(4):
+            y=3.95-i*0.42; ladder.add(Line([-3.66-(3.95-y)*0.13,y,0],[-2.72-(3.95-y)*0.13,y,0],stroke_width=3,color=GREY_B))
+        bucket=Polygon([-2.55,5.55,0],[-1.75,5.15,0],[-1.95,4.55,0],[-2.65,4.85,0],stroke_color=WHITE,stroke_width=4,fill_color=BG,fill_opacity=1)
+        arm=Line([-2.75,5.45,0],[-2.15,5.30,0],stroke_width=5,color=WHITE)
+        xiaohei=VGroup(ladder,legs,body,eyes,bucket,arm)
+        self.play(FadeIn(xiaohei,shift=DOWN*0.2),run_time=0.9)
         pegs=VGroup()
         for r in range(ROWS):
             for i in range(r+1):
