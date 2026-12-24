@@ -11,3 +11,5 @@
 ## Rhythm
 - Quality over frequency: a few substantive posts a week beats bursts.
 - Move folders: drafts/ -> ready-to-post/ -> published/ after posting, with the Instagram link added to caption.md.
+
+- 2026-12-24 — post-009 Malmö Christmas Eve (real images, Remotion) published: https://www.instagram.com/reel/DhU2KZDOdbx/

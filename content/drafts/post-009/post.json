@@ -1,1 +1,24 @@
-{"id":"post-009","title":"Malmö Christmas Eve — real images","account":"@whatawaste49","format":"reel","status":"draft","approved":false,"published":false,"media":["reel.mp4"],"cover":"reel-cover.jpg","caption_file":"caption.md","themes":["christmas","architecture","everyday life"],"created":"2026-12-24","notes":"AI-generated photorealistic scenes (Turning Torso snow, julbord, tree) assembled in Remotion via OpenMontage. 15s.","source":"remotion/index.tsx"}
+{
+  "id": "post-009",
+  "title": "Malm\u00f6 Christmas Eve \u2014 real images",
+  "account": "@whatawaste49",
+  "format": "reel",
+  "status": "published",
+  "approved": true,
+  "published": true,
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "reel-cover.jpg",
+  "caption_file": "caption.md",
+  "themes": [
+    "christmas",
+    "architecture",
+    "everyday life"
+  ],
+  "created": "2026-12-24",
+  "notes": "AI-generated photorealistic scenes (Turning Torso snow, julbord, tree) assembled in Remotion via OpenMontage. 15s.",
+  "source": "remotion/index.tsx",
+  "published_url": "https://www.instagram.com/reel/DhU2KZDOdbx/",
+  "published_date": "2026-12-24"
+}
