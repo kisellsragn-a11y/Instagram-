@@ -1,1 +1,23 @@
-{"id":"post-012","title":"Time in Germany","account":"@whatawaste49","format":"reel","status":"draft","approved":false,"published":false,"media":["reel.mp4"],"cover":"reel-cover.jpg","caption_file":"caption.md","themes":["everyday life","patterns"],"created":"2026-12-24","notes":"Animated version of t-shirt graph Keymore sent: paperwork, trust in DB, jaywalking, genau, German skills, sparkling water.","source":"manim_germany.py"}
+{
+  "id": "post-012",
+  "title": "Time in Sweden",
+  "account": "@whatawaste49",
+  "format": "reel",
+  "status": "published",
+  "approved": true,
+  "published": true,
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "reel-cover.jpg",
+  "caption_file": "caption.md",
+  "themes": [
+    "everyday life",
+    "patterns"
+  ],
+  "created": "2026-12-24",
+  "notes": "Researched foreigner-in-Sweden version inspired by Germany t-shirt graph. Final reel: 6 slides (BankID, winter trust, fika, lagom, Swedish skills, Swedish friends), one per variable with photo background, total graph on photo collage. InterNations: 16% easy local friends.",
+  "source": "manim_sweden2.py",
+  "published_date": "2026-12-24",
+  "published_url": "https://www.instagram.com/reel/DhV2oZyvyFK/"
+}

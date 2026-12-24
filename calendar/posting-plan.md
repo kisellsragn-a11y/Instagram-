@@ -15,3 +15,5 @@
 - 2026-12-24 — post-009 Malmö Christmas Eve (real images, Remotion) published: https://www.instagram.com/reel/DhU2KZDOdbx/
 
 - 2026-12-24 — post-011 Fooled by Randomness Ep.1 survivorship published (v3 cinematic)
+
+- 2026-12-24 — post-012 Time in Sweden published

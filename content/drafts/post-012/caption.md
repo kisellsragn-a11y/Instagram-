@@ -1,13 +1,15 @@
-TIME IN GERMANY 🇩🇪
+TIME IN SWEDEN 🇸🇪
 
-Paperwork: forever.
-Trust in DB: gone by month two.
-Jaywalking: brief rebellion, then obedience.
-Saying "Genau": steady growth.
-German skills and sparkling water: exponential.
+A foreigner's learning curves:
+BankID & personnummer — the key to everything.
+Trust winter will end — gone by February.
+Fika addiction — coffee. bun. repeat. exponential.
+Saying "lagom" — not too much. not too little.
+Swedish skills — slow, then suddenly you dream in Swedish.
+Swedish friends — the slowest curve of all.
 
-Reality has its own learning curve.
+Only 16% of expats say making local friends in Sweden is easy. Everything works. Except that.
 
 wait... think again; what a waste
 
-#germany #expatlife #dataviz #genau #deutschebahn
+#sweden #expatlife #foreigner #lagom #fika #malmö
