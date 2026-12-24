@@ -4,6 +4,6 @@ Why do Christmas lights ALWAYS die?
 
 Chance all 100 survive: 0.99^100 = 36.6%. So most years, something fails. It's not bad luck. It's multiplication.
 
-god jul. wait... think again.
+god jul. wait... think again; what a waste
 
 #christmas #jul #maths #randomness #mindgames

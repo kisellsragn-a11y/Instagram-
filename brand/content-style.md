@@ -23,3 +23,7 @@
 2. The finding or experiment in 2-3 lines.
 3. Question to the reader.
 4. Hashtags: #randomness #maths #mindgames (adjust to topic)
+
+## Sign-off rule (Keymore, 2026-12-24)
+- Every post ends with: wait... think again; what a waste
+- The final words of every caption and reel end-card are "what a waste".
