@@ -12,3 +12,21 @@ Extracted 2026-12-24 from Keymore's PDF. Own synthesis, not quotes.
 9. Dignity under randomness — Taleb's stoic close: behave so that luck, good or bad, doesn't own you; judge decisions by process, not outcome.
 
 Sign-off for any post from this: wait... think again; what a waste
+
+## More lessons (chapter-by-chapter)
+10. Solon's warning — call no one happy/successful until the end; what luck gave, luck can take, fast. It ain't over until it's over.
+11. Pecking order / relative wealth — people prefer 70k when others make 60k over 80k when others make 90k. Envy is relative, not absolute.
+12. Longevity over maximising — Nero's rule: shoot for staying in the game, cap every loss, love small losses, make winners large. Never sell naked options (unlimited downside).
+13. Alternative histories — one realised path is a single draw from many possible histories; Monte Carlo thinking: replay life 1,000 times, look at the spread, not the one outcome.
+14. Age is beauty — things that survived long (books, habits, dentistry) carry information; the new and young are often toxic until tested by time. Lindy effect in embryo.
+15. Evolution can be fooled — survival of the luckiest, not only the fittest; a trait can spread by chance in a calm environment and fail when the environment changes.
+16. Median is not the message — averages hide asymmetry; ask about the distribution, especially the tails.
+17. Too many millionaires next door — neighbourhoods of winners are survivorship in physical form; Park Avenue is a biased sample.
+18. Data mining / monkeys on typewriters — with enough monkeys, data, or researchers, someone finds a "pattern" by pure chance. Coincidences cluster: birthday paradox is in the book too.
+19. Nonlinearities of life — small advantages compound into winner-take-all; the best product/person often doesn't win, the early-lucky one does.
+20. Probability blindness — our brain can't feel probabilities; we overweight vivid stories and underweight base rates. Journalists explain noise daily.
+21. Skinner pigeons — superstition: reward after a random action creates a ritual. Gamblers' ticks, lucky socks, nose-scratching for rain.
+22. Path dependence of beliefs — people marry their opinions and forget they once believed the opposite; science advances funeral by funeral.
+23. Pascal's wager framing — decide by consequences under uncertainty, not by needing certainty first.
+24. Stoicism / personal elegance — dignity is behaving well regardless of outcome; heroism is easy when it's cheap.
+25. Confusion table — the book's core: mistaking luck for skill, noise for signal, anecdote for causality, forecast for prophecy, belief for knowledge.
