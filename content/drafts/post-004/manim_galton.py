@@ -1,7 +1,8 @@
 from manim import *
 import random
 config.pixel_width=1080; config.pixel_height=1920; config.frame_width=9; config.frame_height=16
-BG="#ffffff"; ACC="#e8b33c"; BLUE="#7fb4c7"
+BG="#ffffff"; ACC="#e8b33c"; BLUE="#2f7fc1"
+PALETTE=["#e4572e","#f2a007","#2f7fc1","#2ea36b","#8e44ad","#e84393"]
 ROWS=10; DX=0.62; DY=0.52; TOP=4.6
 
 class Galton(Scene):
@@ -14,10 +15,10 @@ class Galton(Scene):
         body=Ellipse(width=0.95,height=1.35,fill_color=BLACK,fill_opacity=1,stroke_color=BLACK,stroke_width=3).move_to([-3.15,5.55,0])
         eyes=VGroup(Dot([-3.30,5.78,0],radius=0.045,color=WHITE),Dot([-3.02,5.78,0],radius=0.045,color=WHITE))
         legs=VGroup(Line([-3.35,4.88,0],[-3.35,4.25,0],stroke_width=5,color=BLACK),Line([-2.95,4.88,0],[-2.95,4.25,0],stroke_width=5,color=BLACK))
-        ladder=VGroup(Line([-3.62,4.25,0],[-3.85,2.45,0],stroke_width=4,color=GREY_D),Line([-2.68,4.25,0],[-2.91,2.45,0],stroke_width=4,color=GREY_D))
+        ladder=VGroup(Line([-3.62,4.25,0],[-3.85,2.45,0],stroke_width=4,color=BLUE),Line([-2.68,4.25,0],[-2.91,2.45,0],stroke_width=4,color=BLUE))
         for i in range(4):
-            y=3.95-i*0.42; ladder.add(Line([-3.66-(3.95-y)*0.13,y,0],[-2.72-(3.95-y)*0.13,y,0],stroke_width=3,color=GREY_D))
-        bucket=Polygon([-2.55,5.55,0],[-1.75,5.15,0],[-1.95,4.55,0],[-2.65,4.85,0],stroke_color=BLACK,stroke_width=4,fill_color=WHITE,fill_opacity=1)
+            y=3.95-i*0.42; ladder.add(Line([-3.66-(3.95-y)*0.13,y,0],[-2.72-(3.95-y)*0.13,y,0],stroke_width=3,color=BLUE))
+        bucket=Polygon([-2.55,5.55,0],[-1.75,5.15,0],[-1.95,4.55,0],[-2.65,4.85,0],stroke_color=BLACK,stroke_width=4,fill_color="#f2a007",fill_opacity=1)
         arm=Line([-2.75,5.45,0],[-2.15,5.30,0],stroke_width=5,color=BLACK)
         xiaohei=VGroup(ladder,legs,body,eyes,bucket,arm).scale(1.25,about_point=np.array([-3.15,5.0,0]))
         self.play(FadeIn(xiaohei,shift=DOWN*0.2),run_time=0.9)
@@ -25,7 +26,7 @@ class Galton(Scene):
         for r in range(ROWS):
             for i in range(r+1):
                 x=(i-r/2)*DX; y=TOP-r*DY
-                pegs.add(Dot([x,y,0],radius=0.055,color=BLACK))
+                pegs.add(Dot([x,y,0],radius=0.06,color=PALETTE[r%len(PALETTE)]))
         self.play(FadeIn(pegs),run_time=0.8)
         # bins
         base_y=TOP-ROWS*DY-0.35
@@ -33,7 +34,7 @@ class Galton(Scene):
         walls=VGroup()
         for k in range(12):
             x=(k-5.5)*DX
-            walls.add(Line([x,base_y,0],[x,base_y+1.1,0],stroke_width=3,color=GREY_D))
+            walls.add(Line([x,base_y,0],[x,base_y+1.1,0],stroke_width=3,color=BLUE))
         floor=Line([bins_x[0]-DX/2,base_y,0],[bins_x[-1]+DX/2,base_y,0],stroke_width=4,color=BLACK)
         self.play(Create(walls),Create(floor),run_time=0.7)
 
@@ -54,12 +55,12 @@ class Galton(Scene):
             stack=counts[k]; counts[k]+=1
             land_y=base_y+0.10+stack*0.045
             pts.append([bins_x[k],land_y,0])
-            ball=Dot(pts[0],radius=0.075,color=ACC)
+            ball=Dot(pts[0],radius=0.08,color=PALETTE[b%len(PALETTE)])
             path=VMobject().set_points_as_corners([np.array(p) for p in pts])
             rt=0.20 if b<20 else 0.055
             self.add(ball)
             self.play(MoveAlongPath(ball,path),run_time=rt,rate_func=linear)
-            ball.set_color(BLUE).scale(0.75)
+            ball.scale(0.8)
             landed.add(ball)
             if b==19:
                 note=Text("one ball: unpredictable",font_size=36,color=BLUE).move_to([0,base_y-0.75,0])
