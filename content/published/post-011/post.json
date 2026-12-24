@@ -1,0 +1,26 @@
+{
+  "id": "post-011",
+  "title": "Fooled by Randomness Ep.1 \u2014 Survivorship bias",
+  "series": "Fooled by Randomness",
+  "episode": 1,
+  "account": "@whatawaste49",
+  "format": "reel",
+  "status": "published",
+  "approved": true,
+  "published": true,
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "reel-cover.jpg",
+  "caption_file": "caption.md",
+  "themes": [
+    "randomness",
+    "human mind",
+    "mathematics"
+  ],
+  "created": "2026-12-24",
+  "notes": "100 Xiaohei dots, coin-flip elimination seed 49: 100-49-21-11-10-5-2-2-2-1. Winner crowned. v3 cinematic AI video published; Keymore: not impressed but can work for starters.",
+  "source": "manim_survivorship.py",
+  "published_date": "2026-12-24",
+  "published_url": "https://www.instagram.com/reel/DhVQz23Ml8n/"
+}

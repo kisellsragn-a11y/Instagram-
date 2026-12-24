@@ -13,3 +13,5 @@
 - Move folders: drafts/ -> ready-to-post/ -> published/ after posting, with the Instagram link added to caption.md.
 
 - 2026-12-24 — post-009 Malmö Christmas Eve (real images, Remotion) published: https://www.instagram.com/reel/DhU2KZDOdbx/
+
+- 2026-12-24 — post-011 Fooled by Randomness Ep.1 survivorship published (v3 cinematic)
