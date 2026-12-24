@@ -1,0 +1,25 @@
+{
+  "id": "post-002",
+  "title": "23 people. One shared birthday?",
+  "account": "@whatawaste49",
+  "format": "reel",
+  "status": "published",
+  "approved": true,
+  "published": true,
+  "media": [
+    "reel.mp4"
+  ],
+  "cover": "reel-cover.jpg",
+  "caption_file": "caption.md",
+  "themes": [
+    "mathematics",
+    "patterns",
+    "human mind",
+    "randomness"
+  ],
+  "created": "2026-12-23",
+  "notes": "Birthday paradox computed exactly: P(shared birthday) = 1 - product((365-i)/365). 23 people = 50.73%, 253 pairs. Assumes equally likely birthdays, ignores 29 Feb. Manim reel v2 (2026-12-23 afternoon QC): fixed end-card overlap where dots sat on 'intuition counts people.'; 1080x1920, 12.9s. v1 kept as reel-v1.mp4. Manim source pushed to GitHub 2026-12-24 (b8cf51d). Published after Keymore approval 2026-12-24.",
+  "source": "manim_birthday.py",
+  "instagram_url": "https://www.instagram.com/reel/DhUmGxWPm2_/",
+  "published_at": "2026-12-24"
+}
