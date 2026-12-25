@@ -1,1 +1,13 @@
-{"approved":false,"episode":3,"format":"reel","id":"post-014","notes":"Draft only, prepared 2026-12-25. Cinematic human story: checks every minute, panic sells on red noise, chart recovers green without him, empty hands; neighbour checks once a year calm in garden. Numbers computed: 15% return/10% vol, P(gain) minute 50.2%, day 53.8%, year 93.3%. Safe-zone text y260/y1280, end-card question + sign-off, melodic code music v2 slowed 0.9. 1080x1920, 18.0s. QC frames inspected, volumedetect mean -17.1dB max -2.5dB.","published":false,"series":"FOOLED BY RANDOMNESS","title":"Noise vs signal"}
+{
+  "approved": true,
+  "episode": 3,
+  "format": "reel",
+  "id": "post-014",
+  "instagram_url": "https://www.instagram.com/reel/DhYTq7Vui0F/",
+  "media_fbid": "18668839324002614",
+  "notes": "Prepared 2026-12-25. Cinematic human story: checks every minute, panic sells on red noise, chart recovers green without him, empty hands; neighbour checks once a year calm in garden. Numbers computed: 15% return/10% vol, P(gain) minute 50.2%, day 53.8%, year 93.3%. Safe-zone text y260/y1280, end-card question + sign-off, melodic code music v2 slowed 0.9. 1080x1920, 18.0s. QC frames inspected, volumedetect mean -17.1dB max -2.5dB. Wording fixed 2026-12-25: caption and on-screen text now chance of being up (minute 50.2% up, year 93.3% up), not % noise/signal. Reel re-rendered text segment 12.75-15s, cover updated, QC frame inspected, volumedetect mean -17.1dB max -2.5dB. Published 2026-12-25 after Keymore approved fixed version.",
+  "published": true,
+  "published_date": "2026-12-25",
+  "series": "FOOLED BY RANDOMNESS",
+  "title": "Noise vs signal"
+}

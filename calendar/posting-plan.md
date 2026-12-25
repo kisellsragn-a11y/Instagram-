@@ -18,3 +18,4 @@
 
 - 2026-12-24 — post-012 Time in Sweden published
 - 2026-12-24 — post-013 Fooled by Randomness Ep.2 Russian roulette published
+- 2026-12-25 — post-014 Fooled by Randomness Ep.3 Noise vs signal published https://www.instagram.com/reel/DhYTq7Vui0F/
